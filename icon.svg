@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="100%" height="100%">
+  <g shape-rendering="geometricPrecision">
+    <!-- 45° 硬投影：跟外壳同一个圆角矩形，往右下挪 12 -->
+    <rect x="32" y="32" width="192" height="192" rx="46" fill="#1c1e21" opacity="0.32"/>
+
+    <!-- 外壳：下沿厚度 + 壳体 + 上沿高光 -->
+    <rect x="20" y="20" width="192" height="192" rx="46" fill="#92969c"/>
+    <rect x="20" y="20" width="192" height="180" rx="46" fill="#b9bcc1"/>
+    <rect x="20" y="172" width="192" height="28" fill="#b9bcc1"/>
+    <path d="M66 23 H166" stroke="#d3d6d9" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- 键帽：硬投影 + 底座 + 梯形顶面 -->
+    <rect x="66" y="70" width="120" height="112" rx="24" fill="#87898e"/>
+    <rect x="56" y="60" width="120" height="112" rx="24" fill="#8a3f24"/>
+    <path d="M70 64 H162 L170 152 H62 Z" fill="#b5542f" stroke="#b5542f"
+          stroke-width="6" stroke-linejoin="round"/>
+    <path d="M78 68 H154" stroke="#cc7d58" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- 播放三角：开始渲染 -->
+    <path d="M102 90 L138 108 L102 126 Z" fill="#f7f3ef" stroke="#f7f3ef"
+          stroke-width="6" stroke-linejoin="round"/>
+  </g>
+</svg>
